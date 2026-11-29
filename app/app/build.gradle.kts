@@ -50,8 +50,8 @@ val keystoreProps = Properties().apply {
 // cambia per tutte e due le cose insieme.
 // 28/11/2026 — 1.0.0: si riparte da capo. La numerazione vecchia (43.x) si
 // ferma qui: questa e' la prima versione della nuova app.
-val appVersionCode = 71
-val appVersionName = "1.0.0"
+val appVersionCode = 72
+val appVersionName = "2.0.0"
 
 android {
     namespace = "org.luxverse.app"
